@@ -1,3 +1,1 @@
-Welcome to the FN_Mortality wiki!
-
-Setup your computer
+[Setup your computer](https://github.com/XinsongDu/FN_Mortality/wiki/1.-Setup-your-computer)
