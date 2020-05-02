@@ -1,1 +1,1 @@
-[Setup your computer](https://github.com/XinsongDu/FN_Mortality/wiki/1.-Setup-your-computer)
+[Convert HCUP data to spreadsheet](https://github.com/XinsongDu/FN_Mortality/wiki/1.-Setup-your-computer)
